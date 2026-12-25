@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizPulse | Interactive Trivia Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>QuizPulse</h1>
+      <span id="progress-text">1 / 5</span>
+    </header>
+
+    <div class="progress-bar">
+      <div id="progress-fill" class="progress-fill"></div>
+    </div>
+
+    <div id="quiz-area">
+      <h2 id="question" class="question">Question text goes here</h2>
+      <div id="options" class="options"></div>
+      <button id="next-btn" class="primary hidden">Next Question →</button>
+    </div>
+
+    <div id="result-area" class="result-area hidden">
+      <div class="trophy">🏆</div>
+      <h2>Quiz Complete!</h2>
+      <p id="score-text">You scored 0 out of 5</p>
+      <button id="restart-btn" class="primary">Play Again</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
