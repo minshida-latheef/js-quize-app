@@ -24,7 +24,7 @@ A sleek, dark-mode interactive web development trivia quiz built with vanilla HT
 
 2\. Open `index.html` in any web browser.
 
-
+[click to view]( https://minshida-latheef.github.io/js-quize-app/)
 
 \## Tech Stack
 
